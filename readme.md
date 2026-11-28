@@ -33,28 +33,6 @@ My long-term academic goal is to advance my knowledge of intelligent software sy
 
 
 
-## **Why .NET?** 💻
-
-- **Scalable Enterprise Applications**: Develop business-critical software using C#, ASP.NET Core, .NET, SQL Server, and Azure.
-- **Modern Web Development**: Build secure REST APIs, enterprise web applications, and cloud-integrated solutions with modern Microsoft technologies.
-- **Performance & Reliability**: Focus on clean architecture, optimized database design, and high-performance application development.
-- **Cloud & Integration**: Experience integrating Azure services, Azure Communication Services, Cosmos DB, and third-party APIs.
-- **Continuous Improvement**: Passionate about learning emerging technologies and delivering innovative software solutions that create business value.
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="50"> 
-  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="50">
-  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="50">
-</div>
-
-- 💼 Software Engineer at **Komatsu Pakistan Soft (Pvt.) Ltd.**
-- 🚀 Building enterprise applications with **C#, ASP.NET Core, .NET, Azure, React & SQL Server**
-- 🌱 Currently exploring **Cloud Technologies, AI Integration, and Microservices Architecture**
-- 💡 Passionate about solving complex business problems through scalable and maintainable software solutions
-- 🤝 Experienced working in **Agile/Scrum** teams with a focus on collaboration, quality, and continuous improvement
-- 🎯 **5+ years** of professional experience in enterprise software development
-
----
 
 <div align="center">
 
