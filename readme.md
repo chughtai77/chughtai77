@@ -29,7 +29,7 @@ Alongside my professional career, I'm developing my expertise in Data Science, D
 
 I enjoy working on practical projects involving data preprocessing, exploratory data analysis, predictive modelling, and building data-driven applications.
 
-My long-term academic goal is to advance my knowledge of intelligent software systems, scalable data processing, and AI through postgraduate study and research.
+⚡My long-term academic goal is to advance my knowledge of intelligent software systems, scalable data processing, and AI through postgraduate study and research.
 
 <br clear="right"/>
 
