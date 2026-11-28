@@ -21,7 +21,7 @@
 
 ## 🚀 About Me
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+<img align="right" alt="Coding" width="260" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
 I'm a Software Engineer and Computer Science graduate with professional experience in enterprise application development using C#, .NET, SQL Server, and modern software engineering practices.
 
@@ -31,7 +31,7 @@ I enjoy working on practical projects involving data preprocessing, exploratory 
 
 My long-term academic goal is to advance my knowledge of intelligent software systems, scalable data processing, and AI through postgraduate study and research.
 
-
+<br clear="right"/>
 ---
 
 
