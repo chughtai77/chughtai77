@@ -17,7 +17,7 @@
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="800">
 </div>
 
-
+---
 
 ## 🚀 About Me
 
@@ -32,9 +32,8 @@ I enjoy working on practical projects involving data preprocessing, exploratory 
 My long-term academic goal is to advance my knowledge of intelligent software systems, scalable data processing, and AI through postgraduate study and research.
 
 
+---
 
-
-<div align="center">
 
 ## 🛠️ Tech Stack & Professional Skills
 </div>
