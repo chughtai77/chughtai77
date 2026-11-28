@@ -1,13 +1,16 @@
 
+
 <h1 align="center">Hi 👋, I'm Imran Chughtai</h1>
 
 <h3 align="center">
-  🚀 Software Engineer | Data Engineering | Artificial Intelligence
+  🚀 Software Engineer | 📊 Data Scientist | 🤖 AI & Data Engineering
 </h3>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=950&lines=Data+Engineering;Artificial+Intelligence;Machine+Learning;Data+Pipelines+%26+ETL;Building+Intelligent+Data-Driven+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&height=70&lines=.NET+Developer+%7C+C%23+%7C+SQL+Server;Data+Scientist+%7C+Python+%7C+Pandas+%7C+NumPy;Machine+Learning+%7C+Scikit-learn+%7C+Predictive+Analytics;AI+Engineer+%7C+Intelligent+Systems;Data+Engineering+%7C+ETL+%7C+Data+Pipelines;Building+Intelligent+Data-Driven+Solutions"
+       alt="Imran Chughtai Professional Introduction" />
 </div>
+
 
 
 <div align="center">
