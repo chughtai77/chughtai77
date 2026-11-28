@@ -31,9 +31,7 @@ I enjoy working on practical projects involving data preprocessing, exploratory 
 
 My long-term academic goal is to advance my knowledge of intelligent software systems, scalable data processing, and AI through postgraduate study and research.
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
-</div>
+
 
 ## **Why .NET?** 💻
 
