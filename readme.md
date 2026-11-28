@@ -1,17 +1,14 @@
-# Hi there! 👋 I'm Imran Chughtai
+
+<h1 align="center">Hi 👋, I'm Imran Chughtai</h1>
+
+<h3 align="center">
+  🚀 Software Engineer | Data Engineering | Artificial Intelligence
+</h3>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=1000&color=0078D4&center=true&vCenter=true&width=900&lines=Software+Engineer+%7C+.NET+Developer;C%23+%7C+ASP.NET+Core+%7C+Azure+%7C+React;Building+Scalable+Enterprise+Applications;REST+APIs+%7C+Cloud+Solutions+%7C+SQL+Server;Always+Learning+New+Technologies" alt="Typing SVG" />
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=950&lines=Data+Engineering;Artificial+Intelligence;Machine+Learning;Data+Pipelines+%26+ETL;Building+Intelligent+Data-Driven+Systems" alt="Typing SVG" />
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500"/>
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2000&pause=800&color=0078D4&center=true&vCenter=true&multiline=true&width=900&height=150&lines=Software+Engineer+%F0%9F%92%BB;.NET+Developer+%F0%9F%9A%80;Building+Scalable+Enterprise+Applications+%E2%9A%A1;C%23+%7C+ASP.NET+Core+%7C+Azure+%7C+React+%E2%98%81%EF%B8%8F;5%2B+Years+of+Professional+Experience+%F0%9F%8F%86" alt="Typing SVG" />
-</div>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="800">
