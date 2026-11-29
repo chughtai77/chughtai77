@@ -88,15 +88,9 @@ I enjoy working on practical projects involving data preprocessing, exploratory 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/imran-chughtai-a9297621b/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
-       alt="LinkedIn"
-       width="35"
-       height="35"/>
-</a>
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chughtai77)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chughtai77)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imran-chughtai-a9297621b/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imran.chughtai77@gmail.com)
-
 
 
 
